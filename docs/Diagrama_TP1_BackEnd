@@ -1,0 +1,64 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="NQ2lGCDqqSrfzsKik91Q">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ws4qMGMSPiLOQ_Mdpp6X-21" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="520" width="280" x="280" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ws4qMGMSPiLOQ_Mdpp6X-6" parent="ws4qMGMSPiLOQ_Mdpp6X-21" style="rounded=0;whiteSpace=wrap;html=1;rotation=0;verticalAlign=top;align=center;" value="&lt;div&gt;Sistema de Gestão de Biblioteca&lt;/div&gt;" vertex="1">
+          <mxGeometry height="519.9999999999999" width="280" as="geometry" />
+        </mxCell>
+        <mxCell id="ws4qMGMSPiLOQ_Mdpp6X-4" parent="ws4qMGMSPiLOQ_Mdpp6X-21" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Solicitar Empréstimo." vertex="1">
+          <mxGeometry height="112.77108433734938" width="219.21708185053384" x="30.391459074733095" y="99.57020251217634" as="geometry" />
+        </mxCell>
+        <mxCell id="ws4qMGMSPiLOQ_Mdpp6X-19" parent="ws4qMGMSPiLOQ_Mdpp6X-21" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Processar Devolução." vertex="1">
+          <mxGeometry height="112.77108433734938" width="219.21708185053384" x="30.390769230769262" y="298.7234042553191" as="geometry" />
+        </mxCell>
+        <mxCell id="ws4qMGMSPiLOQ_Mdpp6X-10" edge="1" parent="1" source="ws4qMGMSPiLOQ_Mdpp6X-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ws4qMGMSPiLOQ_Mdpp6X-4" value="">
+          <mxGeometry relative="1" x="0.5298" as="geometry">
+            <Array as="points">
+              <mxPoint x="240" y="295" />
+              <mxPoint x="240" y="236" />
+            </Array>
+            <mxPoint x="389" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ws4qMGMSPiLOQ_Mdpp6X-12" edge="1" parent="1" source="ws4qMGMSPiLOQ_Mdpp6X-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="ws4qMGMSPiLOQ_Mdpp6X-4" value="">
+          <mxGeometry relative="1" x="-0.3387" as="geometry">
+            <Array as="points">
+              <mxPoint x="600" y="295" />
+              <mxPoint x="600" y="236" />
+            </Array>
+            <mxPoint x="389" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ws4qMGMSPiLOQ_Mdpp6X-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="Membro" vertex="1">
+          <mxGeometry height="130" width="60" x="40" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="ws4qMGMSPiLOQ_Mdpp6X-3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="Bibliotecário" vertex="1">
+          <mxGeometry height="130" width="60" x="740" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="ws4qMGMSPiLOQ_Mdpp6X-23" edge="1" parent="1" source="ws4qMGMSPiLOQ_Mdpp6X-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="ws4qMGMSPiLOQ_Mdpp6X-19" value="">
+          <mxGeometry relative="1" x="-0.5416" as="geometry">
+            <Array as="points">
+              <mxPoint x="770" y="435.1" />
+            </Array>
+            <mxPoint x="890.4" y="364" as="sourcePoint" />
+            <mxPoint x="650.4" y="305" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ws4qMGMSPiLOQ_Mdpp6X-25" edge="1" parent="1" source="ws4qMGMSPiLOQ_Mdpp6X-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ws4qMGMSPiLOQ_Mdpp6X-19" value="">
+          <mxGeometry relative="1" x="0.5077" as="geometry">
+            <Array as="points">
+              <mxPoint x="70" y="435.1" />
+            </Array>
+            <mxPoint x="70.39" y="499" as="sourcePoint" />
+            <mxPoint x="310.39" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
